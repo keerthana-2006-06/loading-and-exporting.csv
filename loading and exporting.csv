@@ -1,0 +1,23 @@
+import pandas as pd
+
+# Load COVID dataset
+covid_data = pd.read_csv("covid_data.csv")
+
+print("First 5 rows of COVID Dataset:")
+print(covid_data.head())
+
+print("\nDataset Information:")
+print(covid_data.info())
+
+print("\nStatistical Summary:")
+print(covid_data.describe())
+
+
+# Load Employee dataset
+employee_data = pd.read_csv("employee_data.csv")
+
+print("\nFirst 5 rows of Employee Dataset:")
+print(employee_data.head())
+
+print("\nSummary Statistics of Employee Dataset:")
+print(employee_data.describe())
